@@ -11,7 +11,7 @@
 
 Summary:	A set of documentation tools: man, apropos and whatis
 Name:		man-db
-Version:	2.13.2
+Version:	2.13.3
 Release:	1
 License:	GPLv2
 Group:		System/Base
